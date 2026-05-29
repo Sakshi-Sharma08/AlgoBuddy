@@ -40,6 +40,7 @@
 Most DSA resources are walls of text and static diagrams. **AlgoBuddy changes that** by letting you interact with every data structure and algorithm in real time.
 
 <table>
+<tr>   
 <td width="52%">
 
 ## 😫 The Problem
@@ -49,7 +50,7 @@ Most DSA resources are walls of text and static diagrams. **AlgoBuddy changes th
 - Hard to stay motivated without visible progress
 
 </td>
-<td width="47%">
+<td width="48%">
 
 ## ✅ The AlgoBuddy Way
 - **Watch** algorithms execute step-by-step
@@ -58,6 +59,7 @@ Most DSA resources are walls of text and static diagrams. **AlgoBuddy changes th
 - **Read** companion blogs for deeper theory
 
 </td>
+</tr>
 </table>
 
 <br/>
